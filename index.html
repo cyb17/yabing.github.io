@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio template for GitHub Pages."
+    />
+    <title>Your Name - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bricolage+Grotesque:wght@600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+
+    <header class="topbar container">
+      <a class="brand" href="#home">YN.</a>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container reveal">
+        <p class="eyebrow">Available for freelance and full-time roles</p>
+        <h1>
+          I design and build digital products that are
+          <span>fast</span>, <span>useful</span>, and <span>memorable</span>.
+        </h1>
+        <p class="intro">
+          I am Your Name, a product-minded developer focused on web experiences,
+          data-informed decisions, and clean engineering.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Work With Me</a>
+        </div>
+      </section>
+
+      <section id="projects" class="projects container reveal">
+        <div class="section-head">
+          <h2>Selected Projects</h2>
+          <p>Swap these examples with your real work.</p>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section id="about" class="about container reveal">
+        <div class="section-head">
+          <h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>What I Do</h3>
+            <p>
+              I ship end-to-end product features from prototype to production,
+              balancing velocity, maintainability, and business impact.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Core Skills</h3>
+            <ul id="skills-list" class="skill-list"></ul>
+          </article>
+          <article class="panel">
+            <h3>Highlights</h3>
+            <ul class="highlights">
+              <li>Built products used by 100k+ monthly users.</li>
+              <li>Reduced page load times by over 40%.</li>
+              <li>Mentored cross-functional teams and interns.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact container reveal">
+        <div class="contact-card">
+          <h2>Let us build something great</h2>
+          <p>
+            Best way to reach me:
+            <a href="mailto:you@email.com">you@email.com</a>
+          </p>
+          <div class="socials">
+            <a
+              href="https://github.com/yourname"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/yourname"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+            <a href="https://x.com/yourname" target="_blank" rel="noreferrer"
+              >X</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> Your Name. Built for GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
